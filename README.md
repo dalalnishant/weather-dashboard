@@ -11,9 +11,9 @@ A full-stack weather application with a **React** frontend and a **Java Spring B
 ```
 ┌──────────────────┐         ┌──────────────────┐         ┌──────────────────┐
 │   React SPA      │  HTTPS  │  Java Backend    │  HTTPS  │  Open-Meteo API  │
-│  (localhost:3000) │ ──────► │  (localhost:8080) │ ──────► │  (api.open-meteo) │
-│                   │         │                   │         │                  │
-│  No secrets here  │         │  API keys in env  │         │  Free, no key    │
+│  (localhost:3000)│ ──────► │  (localhost:8080)│ ──────► │  (api.open-meteo)│
+│                  │         │                  │         │                  │
+│  No secrets here │         │  API keys in env │         │  Free, no key    │
 └──────────────────┘         └──────────────────┘         └──────────────────┘
 ```
 
