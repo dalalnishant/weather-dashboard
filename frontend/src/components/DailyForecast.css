@@ -1,0 +1,169 @@
+/* ─── Daily Forecast ─── */
+
+.daily-card {
+  background: var(--color-bg-card);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: 1.5rem 1.75rem;
+}
+
+.daily-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+}
+
+.daily-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.daily-row {
+  display: grid;
+  grid-template-columns: 120px 60px 1fr 140px;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  transition: all var(--transition);
+}
+.daily-row:hover {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: var(--color-border);
+}
+.daily-row--today {
+  background: rgba(56, 189, 248, 0.08);
+  border-color: rgba(56, 189, 248, 0.2);
+}
+
+.daily-day {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.daily-day-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.daily-date {
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+}
+
+.daily-icon-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.daily-icon {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.daily-precip-label {
+  font-size: 0.6rem;
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+.daily-temp-col {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.daily-temp-min {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  min-width: 35px;
+  text-align: right;
+}
+
+.daily-temp-max {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  min-width: 35px;
+}
+
+.daily-temp-bar {
+  flex: 1;
+  height: 5px;
+  background: var(--color-border);
+  border-radius: 3px;
+  position: relative;
+  overflow: hidden;
+  min-width: 40px;
+}
+
+.daily-temp-range {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--color-accent-cold), var(--color-accent-warm));
+  transition: all 0.5s ease;
+}
+
+.daily-desc-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.daily-desc {
+  font-size: 0.78rem;
+  color: var(--color-text-secondary);
+  text-transform: capitalize;
+}
+
+.daily-wind {
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+  .daily-row {
+    grid-template-columns: 80px 48px 1fr 100px;
+    gap: 0.5rem;
+    padding: 0.5rem 0.65rem;
+  }
+  .daily-desc-col {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .daily-card {
+    padding: 1rem;
+  }
+  .daily-row {
+    grid-template-columns: 65px 40px 1fr;
+    gap: 0.4rem;
+    padding: 0.5rem 0.5rem;
+  }
+  .daily-desc-col {
+    display: none;
+  }
+  .daily-day-name {
+    font-size: 0.75rem;
+  }
+  .daily-temp-min,
+  .daily-temp-max {
+    font-size: 0.7rem;
+    min-width: 28px;
+  }
+}

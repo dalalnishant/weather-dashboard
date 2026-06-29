@@ -1,0 +1,122 @@
+/* ═════════════════════════════════════════════════════════════════════
+   Current Weather Card
+   ═════════════════════════════════════════════════════════════════════ */
+
+.current-card {
+  background: var(--color-bg-card);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: 1.75rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  transition: all var(--transition);
+}
+
+.current-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.current-loc {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+}
+
+.current-main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.current-icon-row {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.current-icon {
+  font-size: 4.5rem;
+  line-height: 1;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.3));
+}
+
+.current-temp-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.current-temp {
+  font-size: 3.5rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  color: var(--color-text-primary);
+}
+
+.current-desc {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  text-transform: capitalize;
+}
+
+.current-stats {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.6rem 1rem;
+  background: var(--color-bg-glass);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  min-width: 100px;
+  flex: 1;
+}
+
+.stat-label {
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.stat-value {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 600px) {
+  .current-card {
+    padding: 1.25rem 1rem;
+    gap: 1rem;
+  }
+  .current-icon {
+    font-size: 3.5rem;
+  }
+  .current-temp {
+    font-size: 2.75rem;
+  }
+  .current-stats {
+    gap: 0.5rem;
+  }
+  .stat {
+    min-width: 80px;
+    padding: 0.5rem 0.75rem;
+  }
+}

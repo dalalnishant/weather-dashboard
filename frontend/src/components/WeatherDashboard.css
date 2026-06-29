@@ -1,0 +1,39 @@
+/* ═════════════════════════════════════════════════════════════════════
+   Weather Dashboard
+   ═════════════════════════════════════════════════════════════════════ */
+
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.dashboard-row {
+  width: 100%;
+}
+
+.dashboard-row--main {
+  display: grid;
+  grid-template-columns: 1fr 0.55fr;
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 1024px) {
+  .dashboard-row--main {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard {
+    gap: 1rem;
+  }
+}

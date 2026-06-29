@@ -1,0 +1,42 @@
+# ─── Java / Maven ───
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+*.log
+
+# ─── IDE / Editor ───
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-*
+
+# ─── Environment & Secrets ───
+.env
+.env.local
+.env.*.local
+*.env
+application-local.properties
+application-secrets.properties
+*.p12
+*.jks
+*.keystore
+*.pem
+credentials.json
+
+# ─── OS ───
+.DS_Store
+Thumbs.db
+*.tmp
+
+# ─── Build output ───
+build/
+dist/
+out/
